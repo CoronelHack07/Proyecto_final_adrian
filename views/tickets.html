@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SECURE_DASHBOARD - Mini Ticket System</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+    <nav>
+        <div class="nav-brand">
+            &lt;MINI_TICKETS_SYS /&gt;
+        </div>
+        <div class="nav-user">
+            <div class="user-info">
+                <span id="userEmail" style="color:var(--text-main)"></span>
+                <span id="userRole" class="badge"></span>
+            </div>
+            <button id="logoutBtn">ABORT_SESSION</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Create Section (User Only) -->
+        <section id="createSection" class="hidden">
+            <div class="card">
+                <div class="section-header">
+                    <h2>> NEW_TICKET_PROTOCOL</h2>
+                </div>
+                <form id="createTicketForm">
+                    <div class="form-group">
+                        <label>ERROR_TITLE</label>
+                        <input type="text" id="ticketTitle" required placeholder="System Failure detected...">
+                    </div>
+                    <div class="form-group">
+                        <label>LOG_DESCRIPTION</label>
+                        <textarea id="ticketDesc" required rows="3" placeholder="Detailed logs..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">SUBMIT_LOG</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- List Section -->
+        <section>
+            <div class="section-header">
+                <h2>> ACTIVE_TICKETS_DATABASE</h2>
+            </div>
+            <div id="ticketsList" class="tickets-grid">
+                <!-- Tickets injected here -->
+            </div>
+        </section>
+    </main>
+    <script src="/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SECURE_LOGIN - Mini Ticket System</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body class="auth-page">
+    <div class="auth-card">
+        <div class="auth-header">
+            <h1>&lt;ROOT_ACCESS /&gt;</h1>
+            <p>Identifíquese para continuar</p>
+        </div>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" required placeholder="admin@test.com">
+                <small class="field-error" id="emailError"></small>
+            </div>
+            <div class="form-group">
+                <label for="password">Clave de Acceso</label>
+                <input type="password" id="password" required placeholder="******">
+                <small class="field-error" id="passwordError"></small>
+            </div>
+            <p id="errorMsg" style="color: var(--primary); font-family: 'Share Tech Mono';"></p>
+            <button type="submit" class="btn-full" id="loginBtn">EXECUTE_LOGIN</button>
+        </form>
+
+        <div
+            style="margin-top: 1.5rem; border-top: 1px dashed var(--border); padding-top: 1rem; color: var(--text-muted); font-size: 0.8rem; font-family: 'Share Tech Mono';">
+            <strong>[DEFAULT_CREDS]</strong><br>
+            ROOT: admin@test.com / admin123<br>
+            USER: user@test.com / user123
+        </div>
+
+        <div class="auth-footer" style="margin-top: 1rem; text-align: center;">
+            <p><a href="/register">[ NUEVO USUARIO ]</a></p>
+        </div>
+    </div>
+    <script src="/main.js"></script>
+</body>
+
+</html>

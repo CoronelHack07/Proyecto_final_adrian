@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  app:
+    image: ramirog07/sistema_ticket_ti:latest
+    container_name: sistema_ticket
+    ports:
+      - "3000:3000"
+    volumes:
+      # Relative path works on both Windows and Linux
+      - ./data_sistema_ticket:/app/data
+    restart: always
